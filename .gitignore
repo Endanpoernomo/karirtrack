@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables (rahasia database & JWT)
+.env
+.env.local
+
+# Build & logs
+dist/
+build/
+npm-debug.log*
+.DS_Store

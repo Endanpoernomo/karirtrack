@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg-canvas: #faf8f5;
+  --bg-surface: #ffffff;
+  --border-subtle: #ebe5dc;
+  --text-main: #292524;
+  --text-muted: #78716c;
+  --accent-primary: #c2410c;
+  --accent-hover: #9a3412;
+  --accent-soft: #fef6ee;
+  --accent-border: #fed7aa;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sidebar Warm Sand */
+.sidebar-wrapper {
+  width: 255px;
+  min-width: 255px;
+  min-height: 100vh;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-subtle);
+  color: var(--text-main);
+}
+
+.sidebar-link {
+  color: var(--text-muted);
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-weight: 500;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #faf5ef;
+  color: var(--accent-primary);
+  transform: translateX(3px);
+}
+
+.sidebar-link.active {
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  font-weight: 600;
+  border-color: var(--accent-border);
+}
+
+/* Welcome Banner Warm Cream & Terracotta */
+.hero-banner {
+  background: linear-gradient(135deg, #ffffff 0%, #fef6ee 100%);
+  border: 1px solid var(--accent-border);
+  border-radius: 14px;
+  color: var(--text-main);
+}
+
+/* Kartu Bersih dengan Hover Lembut */
+.kt-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 1px 3px rgba(41, 37, 36, 0.03) !important;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.kt-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px -6px rgba(194, 65, 12, 0.08) !important;
+  border-color: #fdba74 !important;
+}
+
+/* Kolom & Kartu Kanban Warm Sand */
+.kanban-column {
+  background-color: #f4efe8;
+  border: 1px solid #e7dfd5;
+  border-radius: 12px;
+}
+
+.kanban-card {
+  border-radius: 10px !important;
+  border: 1px solid #ebe5dc !important;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(41, 37, 36, 0.03) !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.kanban-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px -4px rgba(194, 65, 12, 0.1) !important;
+  border-color: #fb923c !important;
+}
+
+/* Tombol Utama Terracotta */
+.btn-kt {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  font-size: 0.85rem !important;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease !important;
+}
+
+.btn-kt:hover {
+  transform: translateY(-1px);
+}
+
+.btn-kt:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-kt-primary {
+  background-color: var(--accent-primary) !important;
+  border: 1px solid var(--accent-primary) !important;
+  color: #ffffff !important;
+}
+
+.btn-kt-primary:hover {
+  background-color: var(--accent-hover) !important;
+  border-color: var(--accent-hover) !important;
+  box-shadow: 0 6px 14px -3px rgba(194, 65, 12, 0.28);
+}
+
+/* Ikon KPI Terracotta Lembut */
+.kpi-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  border: 1px solid var(--accent-border);
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.kt-card:hover .kpi-icon {
+  transform: scale(1.06);
+  background-color: #ffedd5;
+}
+
+/* Status Dot */
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.progress {
+  background-color: #ebe5dc;
+  border-radius: 999px;
+}
+
+.progress-bar {
+  border-radius: 999px;
+  transition: width 0.5s ease;
+}
